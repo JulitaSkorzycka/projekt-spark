@@ -1,0 +1,90 @@
+{
+  "before": [
+    {
+      "dataset": "train",
+      "rows": 32561,
+      "nulls_per_column": {
+        "age": 0,
+        "workclass": 1836,
+        "fnlwgt": 0,
+        "education": 0,
+        "education_num": 0,
+        "marital_status": 0,
+        "occupation": 1843,
+        "relationship": 0,
+        "race": 0,
+        "sex": 0,
+        "capital_gain": 0,
+        "capital_loss": 0,
+        "hours_per_week": 0,
+        "native_country": 583,
+        "income": 0
+      },
+      "empty_rows": 0,
+      "duplicates": 24,
+      "invalid_values": {
+        "age": 0,
+        "education_num": 0,
+        "hours_per_week": 0,
+        "capital_gain": 0,
+        "capital_loss": 0,
+        "fnlwgt": 0,
+        "income_unexpected": 0
+      },
+      "capital_gain_99999": 159,
+      "education_pairs_distinct": 16,
+      "education_levels": 16
+    },
+    {
+      "dataset": "test",
+      "rows": 16281,
+      "nulls_per_column": {
+        "age": 0,
+        "workclass": 963,
+        "fnlwgt": 0,
+        "education": 0,
+        "education_num": 0,
+        "marital_status": 0,
+        "occupation": 966,
+        "relationship": 0,
+        "race": 0,
+        "sex": 0,
+        "capital_gain": 0,
+        "capital_loss": 0,
+        "hours_per_week": 0,
+        "native_country": 274,
+        "income": 0
+      },
+      "empty_rows": 0,
+      "duplicates": 5,
+      "invalid_values": {
+        "age": 0,
+        "education_num": 0,
+        "hours_per_week": 0,
+        "capital_gain": 0,
+        "capital_loss": 0,
+        "fnlwgt": 0,
+        "income_unexpected": 0
+      },
+      "capital_gain_99999": 85,
+      "education_pairs_distinct": 16,
+      "education_levels": 16
+    }
+  ],
+  "after": {
+    "train_rows": 32537,
+    "test_rows": 16276,
+    "train_positive_rate": 0.2409257153394597,
+    "test_positive_rate": 0.236298844925043,
+    "identical_rows_train_test": 23,
+    "unknown_counts_train": {
+      "workclass": 1836,
+      "occupation": 1843,
+      "native_country": 582
+    }
+  },
+  "missing_pattern_train": {
+    "workclass_and_occupation_unknown": 1836,
+    "positive_rate_when_occupation_unknown": 0.10363537710255019
+  }
+}

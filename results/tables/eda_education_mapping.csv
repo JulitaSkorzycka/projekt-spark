@@ -1,0 +1,17 @@
+education,education_num,count
+Preschool,1,50
+1st-4th,2,166
+5th-6th,3,332
+7th-8th,4,645
+9th,5,514
+10th,6,933
+11th,7,1175
+12th,8,433
+HS-grad,9,10494
+Some-college,10,7282
+Assoc-voc,11,1382
+Assoc-acdm,12,1067
+Bachelors,13,5353
+Masters,14,1722
+Prof-school,15,576
+Doctorate,16,413

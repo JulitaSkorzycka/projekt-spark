@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "spark": {
+    "master": "local[*]",
+    "app_name": "AdultIncome-SparkML",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8
+  },
+  "paths": {
+    "raw_train": "data/adult.data",
+    "raw_test": "data/adult.test",
+    "processed": "data/processed",
+    "results": "results",
+    "models": "models"
+  },
+  "data_split": {
+    "method": "Oficjalny podział UCI: adult.data (trening, 32 561 rekordów) / adult.test (test, 16 281 rekordów). Zbiór testowy nie jest używany w EDA, doborze cech ani doborze parametrów.",
+    "cv_folds": 3
+  },
+  "classification": {
+    "metric_for_selection": "areaUnderROC",
+    "logistic_regression": {
+      "maxIter": 100,
+      "grid": {"regParam": [0.0, 0.01, 0.1], "elasticNetParam": [0.0, 0.5, 1.0]}
+    },
+    "random_forest": {
+      "grid": {"numTrees": [50, 100], "maxDepth": [5, 10, 15]},
+      "maxBins": 64
+    },
+    "gbt": {
+      "grid": {"maxIter": [50, 100], "maxDepth": [3, 5, 7]},
+      "stepSize": 0.1,
+      "maxBins": 64
+    }
+  },
+  "fpm": {
+    "grid": {"minSupport": [0.03, 0.05, 0.1, 0.2], "minConfidence": [0.5, 0.7, 0.9]},
+    "selected": {"minSupport": 0.05, "minConfidence": 0.7},
+    "min_lift_useful": 1.2,
+    "min_improvement": 0.02
+  }
+}

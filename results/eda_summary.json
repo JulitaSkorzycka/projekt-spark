@@ -1,0 +1,36 @@
+{
+  "n_train": 32537,
+  "pearson_with_label": {
+    "age": 0.234,
+    "fnlwgt": -0.0095,
+    "education_num": 0.3353,
+    "capital_gain": 0.2233,
+    "capital_loss": 0.1505,
+    "hours_per_week": 0.2297,
+    "capital_gain_log": 0.2894,
+    "capital_loss_log": 0.1411,
+    "label": 1.0
+  },
+  "spearman_with_label": {
+    "age": 0.2729,
+    "fnlwgt": -0.0108,
+    "education_num": 0.3298,
+    "capital_gain": 0.2782,
+    "capital_loss": 0.141,
+    "hours_per_week": 0.2691,
+    "capital_gain_log": 0.2782,
+    "capital_loss_log": 0.141,
+    "label": 1.0
+  },
+  "cramers_v": {
+    "relationship": 0.4535,
+    "marital_status": 0.4473,
+    "education": 0.3689,
+    "occupation": 0.3519,
+    "sex": 0.216,
+    "workclass": 0.1792,
+    "race": 0.1009,
+    "native_country": 0.0985,
+    "native_region": 0.0387
+  }
+}

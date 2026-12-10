@@ -1,0 +1,11 @@
+items,freq,support
+"capital=none, native_region=US, race=White",33212,0.6803925183864954
+"capital=none, income=<=50K, native_region=US",30688,0.628684981459857
+"capital=none, income=<=50K, race=White",28826,0.5905394054862434
+"income=<=50K, native_region=US, race=White",28483,0.5835125888595252
+"native_region=US, race=White, workclass=Private",26522,0.543338864646713
+"native_region=US, race=White, sex=Male",26437,0.5415975252494213
+"capital=none, native_region=US, workclass=Private",26427,0.5413926617909164
+"capital=none, income=<=50K, native_region=US, race=White",26340,0.5396103497019237
+"capital=none, race=White, workclass=Private",25397,0.520291725564911
+"capital=none, native_region=US, sex=Male",24817,0.5084096449716264

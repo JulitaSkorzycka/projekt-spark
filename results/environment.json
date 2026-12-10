@@ -1,0 +1,15 @@
+{
+  "python": "3.9.6",
+  "pyspark": "3.5.3",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "os": "macOS-26.5-arm64-arm-64bit",
+  "stage_times_s": {
+    "data_prep.py": 6.4,
+    "eda.py": 11.6,
+    "classification.py": 783.1,
+    "fpm.py": 31.5
+  }
+}

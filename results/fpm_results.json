@@ -1,0 +1,23 @@
+{
+  "n_transactions": 48813,
+  "avg_items_per_transaction": 11.867576260422428,
+  "n_distinct_items": 64,
+  "selected": {
+    "minSupport": 0.05,
+    "minConfidence": 0.7
+  },
+  "n_itemsets_selected": 4922,
+  "n_rules_selected": 11778,
+  "n_useful_non_redundant": 93,
+  "reloaded_model_itemsets": 4922,
+  "stability_train_vs_test": {
+    "rules_train": 11875,
+    "rules_test": 11684,
+    "rules_common": 11387,
+    "jaccard": 0.9355077226421294,
+    "mad_conf": 0.007074096647228022,
+    "max_ad_conf": 0.05755027531377965,
+    "mad_lift": 0.012491664442046161,
+    "corr_conf": 0.9908203888671339
+  }
+}
